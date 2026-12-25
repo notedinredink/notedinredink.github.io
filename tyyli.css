@@ -1,0 +1,31 @@
+:root{--paperi:#fbf3df;--muste:#15120f;--puna:#d9261c;--kelta:#ffd42a;--taivas:#8fd0f2;--kortti:#fffaf0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--muste);background:var(--paperi) radial-gradient(#ecdcb8 1.4px,transparent 1.6px) 0 0/12px 12px;font:18px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+main,footer{width:min(920px,100% - 32px);margin:0 auto}
+main{padding:32px 0 8px}
+h1,h2{font-family:Impact,"Arial Narrow Bold","Haettenschweiler","Arial Black",sans-serif;font-weight:400;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(44px,9vw,84px);margin:0;color:var(--puna);letter-spacing:.01em}
+h2{font-size:30px;margin:0 0 10px}
+p{margin:0 0 14px;max-width:66ch}
+a{color:#a3140c;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--muste);outline-offset:3px}
+.ruutu{border:4px solid var(--muste);background:var(--kortti);padding:24px;margin:0 0 24px}
+.ruutu>:last-child{margin-bottom:0}
+.alku{background:linear-gradient(var(--taivas),#d6eefb);display:grid;grid-template-columns:1fr 240px;gap:24px;align-items:end;padding-bottom:0;overflow:hidden}
+.alku .teksti{padding-bottom:28px;align-self:center}
+.alku img{width:100%;height:auto;display:block}
+.alku h1{margin-bottom:14px}
+.seloste{display:inline-block;background:var(--kelta);border:3px solid var(--muste);padding:8px 14px;font-weight:700;margin-bottom:18px}
+.nappi{display:inline-block;background:var(--muste);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px}
+.nappi:hover{background:var(--puna)}
+.kaksi{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.kaksi .ruutu{margin:0}
+.kaksi{margin-bottom:24px}
+ul{margin:0 0 14px;padding-left:22px;max-width:66ch}
+li{margin-bottom:8px}
+.asiakirja h1{font-size:clamp(38px,7vw,60px);margin-bottom:8px}
+.asiakirja h2{margin-top:30px}
+footer{padding:4px 0 40px;font-size:16px}
+footer a{margin-right:20px;display:inline-block;padding:6px 0}
+@media (max-width:680px){.kaksi{grid-template-columns:1fr}.alku{grid-template-columns:1fr}.alku .teksti{padding-bottom:0}.alku img{width:190px;margin:0 auto}.ruutu{padding:18px}.alku{padding-bottom:0}}
